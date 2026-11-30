@@ -1,0 +1,51 @@
+---
+title: Invoices, ATOL Certificates & Emails
+sidebar_position: 4
+---
+
+import Screenshot from '@site/src/components/Screenshot';
+
+<head>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+
+# Invoices, ATOL certificates & emails
+
+## 1. Open the email app
+
+* Click **Email** at the top of the booking.
+* The Retool docs & email app opens with that booking loaded.
+
+<details>
+  <summary>Using Retool for the first time</summary>
+
+First you have to give Retool permission to access data from RezKit. Click 'Connect to RezKit' in Retool and follow the prompts. You will then need to close and reopen the retool app.
+
+</details>
+
+<Screenshot src={require('./img/retool-email-app.png').default} alt="The Retool email app with a booking loaded" caption="The email app. Click to enlarge" />
+
+---
+
+## 2. Generate an invoice or ATOL certificate
+
+* Click **Generate Documents** → **Invoice** or **ATOL Certificate**.
+* It's saved to the booking's **Documents** tab.
+* Customers can download it from their online account.
+
+<Screenshot src={require('./img/retool-generate-documents.png').default} alt="The Generate Documents window" caption="Generate Documents. Click to enlarge" />
+
+---
+
+## 3. Send an email
+
+* Click **Send Email**.
+* Choose a **Standard Email**, or use **Blank & Editable Email** to write your own.
+* **Telephone bookings:** send the **Booking Acknowledgement** from here. Online bookings get it automatically.
+* Emails also appear in the customer's online account.
+* The app keeps a history of emails sent.
+* **Enable Test Mode** to send an example to yourself.
+
+<Screenshot src={require('./img/retool-send-email-standard.png').default} alt="Send Emails: Standard Emails" caption="Standard Emails. Click to enlarge" />
+
+<Screenshot src={require('./img/retool-send-email-blank.png').default} alt="Send Emails: Blank & Editable Email" caption="Blank & Editable Email. Click to enlarge" />

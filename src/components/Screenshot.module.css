@@ -22,7 +22,9 @@
 
 .thumb img {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
+  max-height: 220px;
 }
 
 .caption {
