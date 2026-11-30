@@ -3,6 +3,8 @@ title: Creating a Booking
 sidebar_position: 2
 ---
 
+import Screenshot from '@site/src/components/Screenshot';
+
 <head>
   <meta name="robots" content="noindex, nofollow" />
 </head>
@@ -25,21 +27,18 @@ This page covers the basic process of making a booking. Follow the steps, in thi
 
 ---
 
-## 1. Search for the customer
+## 1. Booking Contact / Lead Customer
 
 * Click **Create Booking** in the left-hand menu (or press **C** then **B**).
 * Leave currency as **GBP**.
 * Under **Booking Contact**, click **Link Customer**.
 * Search by **email** or **surname** → select them.
 
-<details>
-  <summary>📷 Screenshot</summary>
+<Screenshot src={require('./img/link-customer-search.png').default} alt="Searching for a customer in Link Customer" caption="Searching for a customer. Click to enlarge" />
 
-![Create Booking page with a booking contact linked](./img/create-booking-contact.png)
+<Screenshot src={require('./img/create-booking-contact.png').default} alt="Create Booking page with a booking contact linked" caption="Booking contact linked. Click to enlarge" />
 
-</details>
-
-### 1a. Not found? Create them
+### 1a. Customer not found? Create them
 
 * Click **Create & Link Customer**.
 * Fill in **Given Name**, **Family Name**, **Email Address**, **Telephone Number**.
@@ -49,7 +48,7 @@ This page covers the basic process of making a booking. Follow the steps, in thi
 <details>
   <summary>⚠️ See a "Duplicates" button?</summary>
 
-The customer already has more than one record. Merge them before you carry on. Don't create another one.
+The customer already has more than one record. You can merge them. See 'Merging customers' section.
 
 </details>
 
@@ -61,19 +60,10 @@ You'll add passengers and the tour first, then save everything once in Step 4.
 
 ## 2. Add the passengers
 
-* Contact is travelling? Click **Add As Passenger** (it changes to **Added As Passenger**).
-* For everyone else:
-  * Already a customer → **Link Customer**
+* Booking contact is travelling? Click **Add As Passenger**.
+* Other passengers:
+  * Are they already a customer → **Link Customer**
   * New → **Add Passenger**, then fill in **Title**, **Given Name**, **Family Name**, **Date of Birth**, **Email Address**
-
-<details>
-  <summary>✈️ Flight inclusive? Names must match the passport</summary>
-
-Airlines reject tickets where the name doesn't match the passport exactly.
-
-You **don't** need passport numbers yet. They're collected later, when flights are ticketed.
-
-</details>
 
 ---
 
