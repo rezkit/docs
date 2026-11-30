@@ -35,6 +35,10 @@ const config = {
           editUrl:
             'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
         },
+        sitemap: {
+          // Keep the private Naturetrek guide out of the public sitemap
+          ignorePatterns: ['/docs/naturetrek/**', '/docs/naturetrek'],
+        },
         theme: {
           customCss: require.resolve('./src/css/custom.scss'),
         },
