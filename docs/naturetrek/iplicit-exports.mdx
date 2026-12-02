@@ -1,0 +1,52 @@
+---
+title: Iplicit Exports
+sidebar_position: 7
+---
+
+<head>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+
+# Iplicit exports
+
+## Introduction
+
+Two reports export information for import into the Iplicit Finance system. Both create a CSV of the relevant information.
+
+The reports are in Retool and can be accessed here: [retool.rezkit.app/rr/app/naturetrek-iplicit-exports](https://retool.rezkit.app/rr/app/naturetrek-iplicit-exports)
+
+For testing purposes, you can currently only run the report from 01 Dec 2026.
+
+---
+
+## 1. Transactions Export
+
+* Select the appropriate organization (use **Naturetrek (sandbox)** for testing and just **Naturetrek** for live).
+* Choose the date/time range of transactions to export.
+* All transactions will be listed on screen, grouped by type and + or -.
+* You can then export to CSV for upload to Iplicit.
+* Refunds will be shown as negative.
+* Transfers between bookings will be negative on one booking and positive on the other.
+* All transactions will show the departure code of the main trip on the booking.
+
+---
+
+## 2. Invoices Transfer
+
+In RezKit, 'Product Reservations' are created on a booking for every service booked, i.e. the main trip space, an admin fee, extra hotel nights etc. The prices live on the Product Reservations and Product Reservations each have a status. Prices cannot be changed on Product Reservations, they have to be cancelled and re-booked (confirmed). We log every time a Product Reservation is Confirmed or Cancelled and include them on this report. This provides an accurate view of the revenue for each booking and departure code.
+
+* Select the appropriate organization (use **Naturetrek (sandbox)** for testing and just **Naturetrek** for live).
+* Choose the date/time range of product reservations to export.
+* The report will show you a list of all Confirmed and Cancelled Product Reservations within the date range.
+* You can then export to CSV.
+* All Product Reservations will show the departure code of the main trip on the booking.
+
+---
+
+## 3. General Notes
+
+There are a couple of things we still have to fix or think about:
+
+* Currently if a Pending product reservation is cancelled, it will be included on the report although it was never confirmed. This would provide inaccurate information for Iplicit and create extra negative entries for a departure code.
+* We have discussed back to back bookings a bit with res but we've not reached a final decision on how these should be handled because there are implications for Iplicit. RezKit allows you to add multiple main trips to a booking, but in this case, which departure code should we use, which departure code would extra services be allocated to?
+* We could add further logging / controls to these reports. We could log when each transaction and product reservation has been exported to ensure they are not exported twice, with the ability to view when they were exported and override this to rerun an export if necessary.
